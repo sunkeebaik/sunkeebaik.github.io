@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunkee Baik — Research in RF sensing, integrated sensing and communication, wireless networking, and Open RAN.">
+  <title>Sunkee Baik | Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff;
+      --ink: #202833;
+      --muted: #687383;
+      --rule: #e3e7ec;
+      --accent: #245b76;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "IBM Plex Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: var(--serif); font-size: 17px; line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .page { width: min(100% - 48px, 850px); margin: 0 auto; padding: 68px 0 72px; }
+    .intro { display: grid; grid-template-columns: minmax(0, 1fr) 195px; gap: 42px; align-items: start; }
+    h1 { margin: 0 0 5px; font-size: clamp(2.35rem, 6vw, 3.1rem); line-height: 1.12; font-weight: 600; letter-spacing: -.035em; }
+    .role { margin: 0 0 22px; color: var(--muted); font: 500 .96rem/1.5 var(--sans); }
+    .intro-copy p { margin: 0 0 13px; }
+    .profile-photo {
+      width: 195px; aspect-ratio: 1; border-radius: 50%;
+      display: block; object-fit: cover; background: #fafbfc;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 7px 20px; margin: 22px 0 0; padding: 0; list-style: none; font: .88rem var(--sans); }
+    .links a { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
+    .link-icon { width: 17px; height: 17px; flex: 0 0 17px; color: var(--accent); }
+    .link-icon svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    section { margin-top: 54px; }
+    h2 { margin: 0 0 20px; padding-bottom: 9px; border-bottom: 1px solid var(--rule); font: 600 1.02rem var(--sans); letter-spacing: .015em; }
+    .interests { margin: 0; }
+    .research-item { display: grid; grid-template-columns: 170px minmax(0,1fr); gap: 24px; margin: 0 0 28px; align-items: start; }
+    .research-image { width: 100%; aspect-ratio: 4 / 3; display: block; object-fit: cover; background: #fafbfc; border-radius: 2px; }
+    h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 7px; font: 600 1.04rem/1.4 var(--sans); }
+    .research-icon { width: 23px; height: 23px; flex: 0 0 23px; color: var(--accent); }
+    .research-icon svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    .authors { margin: 0 0 5px; color: var(--muted); font: .86rem/1.55 var(--sans); }
+    .summary { margin: 0; font-size: .98rem; }
+    .subheading { margin: 25px 0 12px; color: var(--muted); font: 500 .84rem var(--sans); letter-spacing: .04em; text-transform: uppercase; }
+    .pub-list { margin: 0; padding-left: 22px; }
+    .pub-list li { padding-left: 4px; margin: 0 0 15px; font-size: .97rem; }
+    .pub-title { font-weight: 600; }
+    .venue { color: var(--muted); font: .87rem var(--sans); }
+    .entry { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 3px 20px; margin: 0 0 20px; }
+    .entry-title { font: 600 .98rem var(--sans); }
+    .when { color: var(--muted); white-space: nowrap; font: .84rem var(--sans); }
+    .entry-detail { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .94rem; }
+    .skills { display: grid; grid-template-columns: 155px minmax(0,1fr); gap: 8px 20px; margin: 0; font-size: .94rem; }
+    .skills dt { font: 500 .88rem var(--sans); }
+    .skills dd { margin: 0; }
+    footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font: .78rem var(--sans); }
+    @media (max-width: 620px) {
+      .page { width: min(100% - 36px, 850px); padding-top: 38px; }
+      .intro { grid-template-columns: 1fr; gap: 20px; }
+      .profile-photo { grid-row: 1; width: 145px; border-radius: 50%; }
+      section { margin-top: 42px; }
+      .research-item { grid-template-columns: 1fr; gap: 13px; }
+      .research-image { max-width: 260px; }
+      .skills { grid-template-columns: 1fr; gap: 2px; }
+      .skills dd { margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+<main class="page">
+  <header class="intro">
+    <div class="intro-copy">
+      <h1>Sunkee Baik</h1>
+      <p class="role">Listener · Learner · Thinker</p>
+      <p>I am interested in understanding and designing wireless systems that connect and sense the physical world.</p>
+      <p>I received my M.S. in Electrical and Computer Engineering from Seoul National University in 2026, where I was advised by Prof. Saewoong Bahk, and my B.S. in Electrical and Electronic Engineering from Yonsei University. Before graduate school, I co-founded a startup, which taught me to start from problems people actually have.</p>
+      <ul class="links">
+        <li><a href="mailto:eyelight100@snu.ac.kr"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>Email</a></li>
+        <!-- Replace # with the public URL of your latest CV PDF. -->
+        <li><a href="#"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>CV</a></li>
+      </ul>
+    </div>
+    <img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Sunkee Baik">
+  </header>
+
+  <section id="interests">
+    <h2>Research Interests</h2>
+    <p class="interests">RF Sensing, Integrated Sensing and Communication (ISAC), Wireless Networking, and Open RAN.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <article class="research-item">
+      <img class="research-image" src="assets/images/research1.jpg" alt="Wi-Fi 6E counterfeit liquor sensing research">
+      <div>
+        <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 8.8a14.2 14.2 0 0 1 19 0M5.7 12a9.4 9.4 0 0 1 12.6 0M9 15.2a4.5 4.5 0 0 1 6 0M12 19h.01"/><path d="M12 19v.1"/></svg></span>Wi-Fi Counterfeit Sensing</h3>
+        <p class="summary">A Wi-Fi 6E-based RF sensing approach for detecting counterfeit liquor non-invasively.</p>
+      </div>
+    </article>
+    <article class="research-item">
+      <img class="research-image" src="assets/images/research2.jpg" alt="Long-range Wi-Fi research">
+      <div>
+        <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h18M3 12l5-5M3 12l5 5M21 12l-5-5M21 12l-5 5"/></svg></span>Long-Range Wi-Fi</h3>
+        <p class="summary">Extending Wi-Fi connectivity over kilometer-scale distances using commercial Wi-Fi radios.</p>
+      </div>
+    </article>
+    <article class="research-item">
+      <img class="research-image" src="assets/images/research3.jpg" alt="mmWave gait sensing research">
+      <div>
+        <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M7.2 1.8c-1.9.1-3 2.1-3.3 4.7L3 13.1c-.4 3.2.2 6.1 2.2 7.3 1.8 1.1 4.2.2 5-1.9.6-1.5.5-3.4.4-5.2l-.5-7.5c-.2-2.6-1-4.1-2.9-4Z"/><path d="M17.1 4.2c-1.8-.2-3.1 1.5-3.7 4l-1.7 7.1c-.7 3.1-.5 6 1.3 7.5 1.6 1.4 4.1.9 5.2-.9.9-1.4 1.1-3.3 1.3-5.1l.9-7.5c.3-2.6-.2-4.3-2.1-5.1Z"/></g></svg></span>mmWave Gait Sensing</h3>
+        <p class="summary">An mmWave sensing approach for identifying individuals by their gait in real-world settings.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="subheading">Manuscripts Under Review</p>
+    <ol class="pub-list">
+      <li><span class="pub-title">“NOTIFI: Non-Invasive Counterfeit Liquor Detection Using Wi-Fi 6E.”</span> <u>Sunkee Baik</u>, Dongrak Choi, Jeongyeup Paik, and Saewoong Bahk. <span class="venue">Under review at IEEE SECON 2027.</span></li>
+      <li><span class="pub-title">“ReachFi: Unlocking Kilometer-Range Connectivity with Commercial Wi-Fi Radios.”</span> Sungbo Eo, Youngwook Son, <u>Sunkee Baik</u>, Jeongyeup Paik, HyunJong Yang, and Saewoong Bahk. <span class="venue">Under review at ACM MobiSys 2027.</span></li>
+    </ol>
+    <p class="subheading">Conference Publications</p>
+    <ol class="pub-list" reversed>
+      <li><span class="pub-title">“Towards Accurate Wi-Fi 6E-based Liquid Sensing in a Static Environment.”</span> <u>Sunkee Baik</u>, Dongrak Choi, and Saewoong Bahk. <span class="venue">ICTC 2025.</span></li>
+      <li><span class="pub-title">“Performance Evaluation of OpenAirInterface-based 5G Standalone Testbed.”</span> Juhun Shin, <u>Sunkee Baik</u>, and Saewoong Bahk. <span class="venue">ICTC 2024.</span></li>
+    </ol>
+  </section>
+
+  <section id="activities">
+    <h2>Professional Activities</h2>
+    <div class="entry">
+      <div class="entry-title">3GPP TSG-RAN WG3 Delegate · Seoul National University</div>
+      <div class="when">2026</div>
+      <p class="entry-detail">Participated in Meeting #131 in Gothenburg, Sweden, and authored the contribution “Architectural Considerations for Service-Aware and AI-Native 6G RAN” (R3-260439).</p>
+    </div>
+    <div class="entry">
+      <div class="entry-title">Reviewer · IEEE Internet of Things Journal</div>
+      <div class="when">2026</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="entry">
+      <div class="entry-title">Co-founder · Yeonpick</div>
+      <div class="when">2021–2023</div>
+      <p class="entry-detail">Developed the overall service strategy and managed business operations. Acquired over 10,000 users.<br><a href="https://www.koreaherald.com/view.php?ud=20230314000516">Korea Herald coverage</a></p>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching Assistant</h2>
+    <div class="entry">
+      <div class="entry-title">Creative Engineering Design · Seoul National University</div>
+      <div class="when">2025</div>
+      <p class="entry-detail">Guided undergraduate students in basic electrical and electronic engineering concepts, Arduino programming, and hands-on development of line-following robots.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-title">Network Protocol Design · Seoul National University</div>
+      <div class="when">2024</div>
+      <p class="entry-detail">Taught undergraduate students the fundamentals of network protocols and the ns-3 network simulator.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-title">Engineering Information Processing · Yonsei University</div>
+      <div class="when">2023</div>
+      <p class="entry-detail">Facilitated interactive sessions on C programming fundamentals using Linux.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>Python, C, JavaScript, MATLAB</dd>
+      <dt>Libraries</dt><dd>PyTorch, OpenCV, Pandas, Seaborn, React</dd>
+      <dt>Network &amp; RF Tools</dt><dd>ns-3, iperf3, Wireshark, PicoScenes, mmWave Studio</dd>
+    </dl>
+  </section>
+
+  <footer>© 2026 Sunkee Baik · Last updated December 2026</footer>
+</main>
+</body>
+</html>
