@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunkee Baik — Research in RF sensing, integrated sensing and communication, wireless networking, and Open RAN.">
+  <meta name="theme-color" content="#001b42">
+  <title>Sunkee Baik | Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #000428;
+      --bg-blue: #003876;
+      --cyan: #6dd5ed;
+      --cyan-soft: #b8d4ff;
+      --ink: #ffffff;
+      --body: #e0e8f3;
+      --muted: #b8c7dc;
+      --glass: rgba(255,255,255,.055);
+      --glass-border: rgba(109,213,237,.22);
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "IBM Plex Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 28px; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background: linear-gradient(135deg, var(--bg-deep) 0%, #001d4b 48%, var(--bg-blue) 100%);
+      background-attachment: fixed;
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--cyan); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { color: #fff; text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 3px; }
+    .particles { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+    .particle {
+      position: absolute; display: block; border-radius: 50%;
+      background: rgba(109,213,237,.58);
+      box-shadow: 0 0 12px rgba(109,213,237,.22);
+      animation: drift 20s ease-in-out infinite;
+    }
+    @keyframes drift {
+      0%,100% { transform: translate3d(0,0,0); }
+      25% { transform: translate3d(38px,-75px,0); }
+      50% { transform: translate3d(-30px,-145px,0); }
+      75% { transform: translate3d(58px,-70px,0); }
+    }
+    .site { position: relative; z-index: 1; }
+    .container { width: min(100% - 44px, 1040px); margin: 0 auto; }
+    .hero {
+      min-height: 100svh; padding: 70px 22px 88px;
+      display: grid; place-items: center; position: relative; text-align: center;
+    }
+    .hero-content { width: min(100%, 780px); animation: fadeUp 1s ease both; }
+    .profile-photo {
+      display: block; width: 195px; height: 195px; margin: 0 auto 27px;
+      border-radius: 50%; object-fit: cover;
+      border: 4px solid var(--cyan);
+      box-shadow: 0 0 34px rgba(109,213,237,.38);
+      animation: floatPhoto 4s ease-in-out infinite;
+    }
+    @keyframes floatPhoto { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    h1 {
+      margin: 0 0 8px;
+      font: 700 clamp(2.3rem, 5.5vw, 3.6rem)/1.1 var(--sans);
+      letter-spacing: -.045em;
+      color: #fff;
+      background: linear-gradient(45deg,#fff 15%,var(--cyan) 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .role { margin: 0 0 22px; color: var(--cyan-soft); font: 500 1rem/1.5 var(--sans); letter-spacing: .025em; }
+    .hero-summary { max-width: 680px; margin: 0 auto; color: var(--body); font-size: 1.13rem; }
+    .hero-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-link {
+      display: inline-flex; align-items: center; gap: 9px; padding: 10px 20px;
+      border: 1px solid rgba(109,213,237,.75); border-radius: 999px;
+      color: var(--cyan); font: 600 .92rem var(--sans); text-decoration: none;
+      transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+    }
+    .hero-link:hover { background: var(--cyan); color: #003876; transform: translateY(-3px); box-shadow: 0 8px 24px rgba(109,213,237,.22); }
+    .hero-link svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .scroll-cue { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); color: var(--cyan); font: .78rem var(--sans); letter-spacing: .15em; text-transform: uppercase; animation: bounce 2s infinite; }
+    .scroll-cue::after { content: "↓"; display: block; margin-top: 2px; text-align: center; font-size: 1.7rem; }
+    @keyframes bounce { 0%,100% { translate: 0 0; } 50% { translate: 0 8px; } }
+    .section { padding: 76px 0; }
+    .section-inner { width: min(100% - 44px, 900px); margin: 0 auto; }
+    .section-heading { margin: 0 0 28px; color: var(--cyan); font: 600 clamp(1.8rem,4vw,2.45rem)/1.2 var(--sans); letter-spacing: -.025em; }
+    .section-heading::after { content: ""; display: block; width: 82px; height: 3px; margin-top: 13px; background: linear-gradient(90deg,var(--cyan),transparent); }
+    .glass-card {
+      background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+      padding: clamp(22px,4vw,34px); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 12px 34px rgba(0,10,35,.12);
+    }
+    .interests { margin: 0; color: var(--body); font-size: 1.12rem; }
+    .research-list { display: grid; gap: 22px; }
+    .research-item { display: grid; grid-template-columns: 210px minmax(0,1fr); gap: 25px; align-items: center; }
+    .research-image { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 9px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); }
+    .research-item h3 { display: flex; align-items: center; gap: 11px; margin: 0 0 8px; color: #fff; font: 600 1.12rem/1.4 var(--sans); }
+    .research-icon { width: 25px; height: 25px; flex: 0 0 25px; color: var(--cyan); }
+    .research-icon svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .summary { margin: 0; color: var(--body); }
+    .subheading { margin: 30px 0 14px; color: var(--cyan-soft); font: 600 .82rem var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+    .pub-list { margin: 0; padding-left: 23px; }
+    .pub-list li { padding-left: 5px; margin: 0 0 17px; color: var(--body); }
+    .pub-title { color: #fff; font-weight: 600; }
+    .venue { color: var(--cyan-soft); font: .88rem var(--sans); }
+    .me { text-decoration: underline; text-decoration-color: var(--cyan); text-underline-offset: 3px; }
+    .entry { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px 18px; margin: 0 0 23px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-title { color: #fff; font: 600 1rem/1.5 var(--sans); }
+    .when { color: var(--cyan-soft); white-space: nowrap; font: .86rem var(--sans); }
+    .entry-detail { grid-column: 1/-1; margin: 0; color: var(--body); font-size: .98rem; }
+    .entry-detail a { font-family: var(--sans); font-size: .88rem; }
+    .skills { display: grid; grid-template-columns: 175px minmax(0,1fr); gap: 12px 22px; margin: 0; }
+    .skills dt { color: var(--cyan-soft); font: 600 .9rem var(--sans); }
+    .skills dd { margin: 0; color: var(--body); }
+    footer { width: min(100% - 44px,900px); margin: 20px auto 0; padding: 24px 0 38px; border-top: 1px solid rgba(109,213,237,.2); color: var(--muted); font: .8rem var(--sans); text-align: center; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s ease, transform .75s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 680px) {
+      .container,.section-inner,footer { width: min(100% - 34px,900px); }
+      .hero { min-height: 92svh; padding-top: 50px; }
+      .profile-photo { width: 155px; height: 155px; }
+      .hero-summary { font-size: 1.02rem; }
+      .section { padding: 54px 0; }
+      .research-item { grid-template-columns: 1fr; gap: 15px; }
+      .research-image { max-width: 330px; }
+      .skills { grid-template-columns: 1fr; gap: 4px; }
+      .skills dd { margin-bottom: 9px; }
+      .entry { grid-template-columns: 1fr; gap: 2px; }
+      .when { grid-row: 2; }
+      .entry-detail { grid-column: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <div class="site">
+    <header class="hero">
+      <div class="hero-content container">
+        <img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Sunkee Baik">
+        <h1>Sunkee Baik</h1>
+        <p class="role">Listener · Learner · Thinker</p>
+        <div class="hero-links">
+          <a class="hero-link" href="mailto:eyelight100@snu.ac.kr">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email
+          </a>
+          <a class="hero-link" href="cv.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV
+          </a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+    </header>
+
+    <main>
+      <section class="section reveal" id="about">
+        <div class="section-inner">
+          <h2 class="section-heading">About</h2>
+          <div class="glass-card">
+            <p class="interests">I am interested in understanding and designing wireless systems that connect and sense the physical world.</p>
+            <p class="interests">I received my M.S. in Electrical and Computer Engineering from Seoul National University in 2026, where I was advised by Prof. Saewoong Bahk, and my B.S. in Electrical and Electronic Engineering from Yonsei University.</p>
+            <p class="interests"> Before graduate school, I co-founded a startup, which taught me to start from problems people actually have.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="interests">
+        <div class="section-inner">
+          <h2 class="section-heading">Research Interests</h2>
+          <div class="glass-card">
+            <p class="interests">RF Sensing, Integrated Sensing and Communication (ISAC), Wireless Networking, and Open RAN.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="research">
+        <div class="section-inner">
+          <h2 class="section-heading">Research</h2>
+          <div class="research-list">
+            <article class="glass-card research-item">
+              <img class="research-image" src="assets/images/research1.jpg" alt="Wi-Fi 6E counterfeit liquor sensing research">
+              <div>
+                <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 8.8a14.2 14.2 0 0 1 19 0M5.7 12a9.4 9.4 0 0 1 12.6 0M9 15.2a4.5 4.5 0 0 1 6 0M12 19h.01"/></svg></span>Wi-Fi Counterfeit Sensing</h3>
+                <p class="summary">A Wi-Fi 6E-based RF sensing approach for detecting counterfeit liquor non-invasively.</p>
+              </div>
+            </article>
+            <article class="glass-card research-item">
+              <img class="research-image" src="assets/images/research2.jpg" alt="Long-range Wi-Fi research">
+              <div>
+                <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h18M3 12l5-5M3 12l5 5M21 12l-5-5M21 12l-5 5"/></svg></span>Long-Range Wi-Fi</h3>
+                <p class="summary">Extending Wi-Fi connectivity over kilometer-scale distances using commercial Wi-Fi radios.</p>
+              </div>
+            </article>
+            <article class="glass-card research-item">
+              <img class="research-image" src="assets/images/research3.jpg" alt="mmWave gait sensing research">
+              <div>
+                <h3><span class="research-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2 0-3 2-3 5l-.5 7c-.2 3 1 5 3 5s3-2 3-5l-.5-7C9 5 8.5 3 7 3Z"/><path d="M17 5c-2 0-3 2-3.5 5l-1 6c-.5 3 .5 5 2.5 5s3.5-1.5 4-4.5l1-6C20.5 7.5 19 5 17 5Z"/></svg></span>mmWave Gait Sensing</h3>
+                <p class="summary">An mmWave sensing approach for identifying individuals by their gait in real-world settings.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="publications">
+        <div class="section-inner">
+          <h2 class="section-heading">Publications</h2>
+          <div class="glass-card">
+            <p class="subheading">Manuscripts Under Review</p>
+            <ol class="pub-list">
+              <li><span class="pub-title">“NOTIFI: Non-Invasive Counterfeit Liquor Detection Using Wi-Fi 6E.”</span> <span class="me">Sunkee Baik</span>, Dongrak Choi, Jeongyeup Paik, and Saewoong Bahk. <span class="venue">Under review at IEEE SECON 2027.</span></li>
+              <li><span class="pub-title">“ReachFi: Unlocking Kilometer-Range Connectivity with Commercial Wi-Fi Radios.”</span> Sungbo Eo, Youngwook Son, <span class="me">Sunkee Baik</span>, Jeongyeup Paik, HyunJong Yang, and Saewoong Bahk. <span class="venue">Under review at ACM MobiSys 2027.</span></li>
+            </ol>
+            <p class="subheading">Conference Publications</p>
+            <ol class="pub-list">
+              <li><span class="pub-title">“Towards Accurate Wi-Fi 6E-based Liquid Sensing in a Static Environment.”</span> <span class="me">Sunkee Baik</span>, Dongrak Choi, and Saewoong Bahk. <span class="venue">ICTC 2025.</span></li>
+              <li><span class="pub-title">“Performance Evaluation of OpenAirInterface-based 5G Standalone Testbed.”</span> Juhun Shin, <span class="me">Sunkee Baik</span>, and Saewoong Bahk. <span class="venue">ICTC 2024.</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="activities">
+        <div class="section-inner">
+          <h2 class="section-heading">Professional Activities</h2>
+          <div class="glass-card">
+            <div class="entry">
+              <div class="entry-title">3GPP TSG-RAN WG3 Delegate · Seoul National University</div>
+              <div class="when">2026</div>
+              <p class="entry-detail">Participated in Meeting #131 in Gothenburg, Sweden, and authored the contribution “Architectural Considerations for Service-Aware and AI-Native 6G RAN” (R3-260439).</p>
+            </div>
+            <div class="entry">
+              <div class="entry-title">Reviewer · IEEE Internet of Things Journal</div>
+              <div class="when">2026</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="experience">
+        <div class="section-inner">
+          <h2 class="section-heading">Work Experience</h2>
+          <div class="glass-card">
+            <div class="entry">
+              <div class="entry-title">Co-founder · Yeonpick</div>
+              <div class="when">2021–2023</div>
+              <p class="entry-detail">Developed the overall service strategy and managed business operations. Acquired over 10,000 users.<br><a href="https://www.koreaherald.com/view.php?ud=20230314000516" target="_blank" rel="noopener noreferrer">Korea Herald coverage</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="teaching">
+        <div class="section-inner">
+          <h2 class="section-heading">Teaching Assistant</h2>
+          <div class="glass-card">
+            <div class="entry">
+              <div class="entry-title">Creative Engineering Design · Seoul National University</div>
+              <div class="when">2025</div>
+              <p class="entry-detail">Guided undergraduate students in basic electrical and electronic engineering concepts, Arduino programming, and hands-on development of line-following robots.</p>
+            </div>
+            <div class="entry">
+              <div class="entry-title">Network Protocol Design · Seoul National University</div>
+              <div class="when">2024</div>
+              <p class="entry-detail">Taught undergraduate students the fundamentals of network protocols and the ns-3 network simulator.</p>
+            </div>
+            <div class="entry">
+              <div class="entry-title">Engineering Information Processing · Yonsei University</div>
+              <div class="when">2023</div>
+              <p class="entry-detail">Facilitated interactive sessions on C programming fundamentals using Linux.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="skills">
+        <div class="section-inner">
+          <h2 class="section-heading">Technical Skills</h2>
+          <div class="glass-card">
+            <dl class="skills">
+              <dt>Programming</dt><dd>Python, C, JavaScript, MATLAB</dd>
+              <dt>Libraries</dt><dd>PyTorch, OpenCV, Pandas, Seaborn, React</dd>
+              <dt>Network &amp; RF Tools</dt><dd>ns-3, iperf3, Wireshark, PicoScenes, mmWave Studio</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Sunkee Baik · Last updated December 2026</footer>
+  </div>
+
+  <script>
+    // Floating particles: subtle movement behind the page content.
+    const particlesContainer = document.getElementById('particles');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+      for (let i = 0; i < 48; i++) {
+        const particle = document.createElement('span');
+        particle.className = 'particle';
+        const size = Math.random() * 4 + 2;
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+        particle.style.left = `${Math.random() * 100}%`;
+        particle.style.top = `${Math.random() * 100}%`;
+        particle.style.animationDuration = `${Math.random() * 12 + 16}s`;
+        particle.style.animationDelay = `${Math.random() * -20}s`;
+        particlesContainer.appendChild(particle);
+      }
+    }
+
+    // Reveal sections gently as they enter the viewport.
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -45px 0px' });
+      document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+    } else {
+      document.querySelectorAll('.reveal').forEach(section => section.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
